@@ -1,0 +1,5 @@
+D:\Personal\C++\Data Wizard\Janus Data Wizard.exe
+D:\Personal\C++\Data Wizard\Janus Data Wizard.dll
+D:\Personal\C++\Data Wizard\Janus Data Wizard.deps.json
+D:\Personal\C++\Data Wizard\Janus Data Wizard.runtimeconfig.json
+D:\Personal\C++\Data Wizard\Janus Data Wizard.pdb

@@ -1,0 +1,16 @@
+C:\Users\joshu\source\repos\Janus Data Wizard\Janus Data Wizard\bin\Debug\netcoreapp3.1\Janus Data Wizard.exe
+C:\Users\joshu\source\repos\Janus Data Wizard\Janus Data Wizard\bin\Debug\netcoreapp3.1\Janus Data Wizard.deps.json
+C:\Users\joshu\source\repos\Janus Data Wizard\Janus Data Wizard\bin\Debug\netcoreapp3.1\Janus Data Wizard.runtimeconfig.json
+C:\Users\joshu\source\repos\Janus Data Wizard\Janus Data Wizard\bin\Debug\netcoreapp3.1\Janus Data Wizard.runtimeconfig.dev.json
+C:\Users\joshu\source\repos\Janus Data Wizard\Janus Data Wizard\bin\Debug\netcoreapp3.1\Janus Data Wizard.dll
+C:\Users\joshu\source\repos\Janus Data Wizard\Janus Data Wizard\bin\Debug\netcoreapp3.1\Janus Data Wizard.pdb
+C:\Users\joshu\source\repos\Janus Data Wizard\Janus Data Wizard\obj\Debug\netcoreapp3.1\Janus Data Wizard.csproj.AssemblyReference.cache
+C:\Users\joshu\source\repos\Janus Data Wizard\Janus Data Wizard\obj\Debug\netcoreapp3.1\Janus_Data_Wizard.MainForm.resources
+C:\Users\joshu\source\repos\Janus Data Wizard\Janus Data Wizard\obj\Debug\netcoreapp3.1\Janus Data Wizard.csproj.GenerateResource.cache
+C:\Users\joshu\source\repos\Janus Data Wizard\Janus Data Wizard\obj\Debug\netcoreapp3.1\Janus Data Wizard.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joshu\source\repos\Janus Data Wizard\Janus Data Wizard\obj\Debug\netcoreapp3.1\Janus Data Wizard.AssemblyInfoInputs.cache
+C:\Users\joshu\source\repos\Janus Data Wizard\Janus Data Wizard\obj\Debug\netcoreapp3.1\Janus Data Wizard.AssemblyInfo.cs
+C:\Users\joshu\source\repos\Janus Data Wizard\Janus Data Wizard\obj\Debug\netcoreapp3.1\Janus Data Wizard.csproj.CoreCompileInputs.cache
+C:\Users\joshu\source\repos\Janus Data Wizard\Janus Data Wizard\obj\Debug\netcoreapp3.1\Janus Data Wizard.dll
+C:\Users\joshu\source\repos\Janus Data Wizard\Janus Data Wizard\obj\Debug\netcoreapp3.1\Janus Data Wizard.pdb
+C:\Users\joshu\source\repos\Janus Data Wizard\Janus Data Wizard\obj\Debug\netcoreapp3.1\Janus Data Wizard.genruntimeconfig.cache

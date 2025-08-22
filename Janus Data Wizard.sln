@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.32413.511
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Janus Data Wizard", "Janus Data Wizard\Janus Data Wizard.csproj", "{A1C11A19-3DF1-461B-B13D-F178ECDE8394}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "Setup", "Setup\Setup.vdproj", "{83CD463F-CA01-498A-87EA-05C4ED02FC37}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A1C11A19-3DF1-461B-B13D-F178ECDE8394}.Debug|Any CPU.ActiveCfg = Release|Any CPU
+		{A1C11A19-3DF1-461B-B13D-F178ECDE8394}.Debug|Any CPU.Build.0 = Release|Any CPU
+		{A1C11A19-3DF1-461B-B13D-F178ECDE8394}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1C11A19-3DF1-461B-B13D-F178ECDE8394}.Release|Any CPU.Build.0 = Release|Any CPU
+		{83CD463F-CA01-498A-87EA-05C4ED02FC37}.Debug|Any CPU.ActiveCfg = Release
+		{83CD463F-CA01-498A-87EA-05C4ED02FC37}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6523E38F-9A5A-4326-B6FA-B20E044AF1B3}
+	EndGlobalSection
+EndGlobal
